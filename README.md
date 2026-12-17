@@ -2,7 +2,7 @@
 Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux
 
 
-Arquivos gerados na pasta /home/kali durante o desafio: 
+--Arquivos gerados na pasta /home/kali durante o desafio: 
 
 192.168.56.101 
 smb_users.txt  
@@ -13,7 +13,12 @@ pass.txt
 senhas_spray.txt 
 varredura.txt
 
-historico de comandos usados no terminal do Kali:
+
+
+
+
+
+--historico de comandos usados no terminal do Kali:
 
 kali㉿kali)-[~]
 └─$ history
